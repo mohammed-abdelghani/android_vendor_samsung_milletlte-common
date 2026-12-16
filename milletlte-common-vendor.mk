@@ -13,10 +13,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
-# Blobs imported from github.com/milletwifi reference vendor trees and
-# github.com/millette/klte CAF blobs (pinned entries prefer the CAF/S5
-# family sources; unpinned prefer millet-native blobs). Re-run
-# extract-files.sh with stock+pinned firmware to replace them.
+# Blobs imported from github.com/milletwifi reference vendor trees,
+# github.com/millette/klte CAF blobs and github.com/S3NEO
+# android_vendor_samsung_matisse-common (pin-exact matches preferred).
+# Re-run extract-files.sh with stock+pinned firmware to replace them.
 
 PRODUCT_COPY_FILES += \
     vendor/samsung/milletlte-common/proprietary/lib/libsensor1.so:vendor/lib/libsensor1.so \
@@ -39,6 +39,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/milletlte-common/proprietary/lib/libfastcvadsp_stub.so:vendor/lib/libfastcvadsp_stub.so \
     vendor/samsung/milletlte-common/proprietary/lib/libfastcvopt.so:vendor/lib/libfastcvopt.so \
     vendor/samsung/milletlte-common/proprietary/lib/libscve.so:vendor/lib/libscve.so \
+    vendor/samsung/milletlte-common/proprietary/lib/libscve_stub.so:vendor/lib/libscve_stub.so \
     vendor/samsung/milletlte-common/proprietary/lib/rfsa/adsp/libadsp_denoise_skel.so:vendor/lib/rfsa/adsp/libadsp_denoise_skel.so \
     vendor/samsung/milletlte-common/proprietary/lib/rfsa/adsp/libapps_mem_heap.so:vendor/lib/rfsa/adsp/libapps_mem_heap.so \
     vendor/samsung/milletlte-common/proprietary/lib/rfsa/adsp/libdspCV_skel.so:vendor/lib/rfsa/adsp/libdspCV_skel.so \
@@ -52,6 +53,11 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/milletlte-common/proprietary/lib/libmmcamera_sr130pc20.so:vendor/lib/libmmcamera_sr130pc20.so \
     vendor/samsung/milletlte-common/proprietary/lib/libmmcamera_sr352.so:vendor/lib/libmmcamera_sr352.so \
     vendor/samsung/milletlte-common/proprietary/bin/mm-qcamera-daemon:vendor/bin/mm-qcamera-daemon \
+    vendor/samsung/milletlte-common/proprietary/lib/libaec_algo_front.so:vendor/lib/libaec_algo_front.so \
+    vendor/samsung/milletlte-common/proprietary/lib/libaec_algo_rear.so:vendor/lib/libaec_algo_rear.so \
+    vendor/samsung/milletlte-common/proprietary/lib/libaf_algo_rear.so:vendor/lib/libaf_algo_rear.so \
+    vendor/samsung/milletlte-common/proprietary/lib/libawb_algo_front.so:vendor/lib/libawb_algo_front.so \
+    vendor/samsung/milletlte-common/proprietary/lib/libawb_algo_rear.so:vendor/lib/libawb_algo_rear.so \
     vendor/samsung/milletlte-common/proprietary/lib/libmmcamera2_stats_algorithm.so:vendor/lib/libmmcamera2_stats_algorithm.so \
     vendor/samsung/milletlte-common/proprietary/lib/libmmcamera_cac2_lib.so:vendor/lib/libmmcamera_cac2_lib.so \
     vendor/samsung/milletlte-common/proprietary/lib/libmmcamera_cac.so:vendor/lib/libmmcamera_cac.so \
@@ -112,6 +118,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/milletlte-common/proprietary/lib/libOmxQcelp13Dec.so:vendor/lib/libOmxQcelp13Dec.so \
     vendor/samsung/milletlte-common/proprietary/lib/libOmxWmaDec.so:vendor/lib/libOmxWmaDec.so \
     vendor/samsung/milletlte-common/proprietary/lib/libmmosal.so:vendor/lib/libmmosal.so \
+    vendor/samsung/milletlte-common/proprietary/lib/libHevcSwDecoder.so:vendor/lib/libHevcSwDecoder.so \
     vendor/samsung/milletlte-common/proprietary/lib/libOmxMux.so:vendor/lib/libOmxMux.so \
     vendor/samsung/milletlte-common/proprietary/lib/libqc-opt.so:vendor/lib/libqc-opt.so \
     vendor/samsung/milletlte-common/proprietary/lib/libqti-perfd-client.so:vendor/lib/libqti-perfd-client.so \
